@@ -1,0 +1,30 @@
+{
+  "user": [],
+  "profile": [],
+  "products": [
+    {
+      "id": 1,
+      "title": "Healthy Chips",
+      "image": "https://via.placeholder.com/100",
+      "category": "Food",
+      "founder": "Rahul",
+      "price": 500
+    },
+    {
+      "id": "40d6",
+      "title": "sdf",
+      "image": "https://img.freepik.com/free-photo/lavender-field-sunset-near-valensole_268835-3910.jpg?semt=ais_hybrid&w=740&q=80",
+      "category": "hight",
+      "founder": "d",
+      "price": "1"
+    },
+    {
+      "id": "b401",
+      "title": "sdf",
+      "image": "https://img.freepik.com/free-photo/lavender-field-sunset-near-valensole_268835-3910.jpg?semt=ais_hybrid&w=740&q=80",
+      "category": "hight",
+      "founder": "d",
+      "price": "454454"
+    }
+  ]
+}
